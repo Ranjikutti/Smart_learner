@@ -1,0 +1,45 @@
+export const seedContent = [
+  {
+    id: 'kqtD5dpn9C8',
+    title: 'Python in 100 Seconds',
+    url: 'https://www.youtube.com/watch?v=kqtD5dpn9C8',
+    playlist: 'Python Basics',
+    type: 'Coding',
+    author: 'Fireship',
+    estimatedMinutes: 8,
+    notes: [
+      'Python is an interpreted language built for readable syntax and fast iteration.',
+      'It is widely used in automation, web apps, data science, and machine learning.',
+      'Indentation is part of the language, so structure matters as much as keywords.',
+      'Beginners tend to learn quickly because the standard library is rich and the syntax stays compact.',
+    ],
+  },
+  {
+    id: 'Tn6-PIqc4UM',
+    title: 'React State Management in 100 Seconds',
+    url: 'https://www.youtube.com/watch?v=Tn6-PIqc4UM',
+    playlist: 'React Patterns',
+    type: 'Frontend',
+    author: 'Fireship',
+    estimatedMinutes: 9,
+    notes: [
+      'React state should stay as local as possible before you reach for shared stores.',
+      'Derived UI should usually be calculated during render instead of copied into extra state.',
+      'Context is useful for dependency sharing, but large frequently changing context values can trigger broad re-renders.',
+    ],
+  },
+  {
+    id: 'PkZNo7MFNFg',
+    title: 'Learn JavaScript - Full Course for Beginners',
+    url: 'https://www.youtube.com/watch?v=PkZNo7MFNFg',
+    playlist: 'JavaScript Foundations',
+    type: 'Coding',
+    author: 'freeCodeCamp.org',
+    estimatedMinutes: 35,
+    notes: [
+      'JavaScript powers browser interactivity through variables, control flow, functions, and events.',
+      'The language is flexible, so building good habits around naming, immutability, and data flow matters early.',
+      'Practice through small DOM projects helps turn syntax into intuition.',
+    ],
+  },
+]
